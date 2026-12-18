@@ -22,7 +22,7 @@
   },
   "homepage": "https://github.com/dobrapyra/Orion#readme",
   "devDependencies": {
-    "gulp": "^4.0.2",
+    "gulp": "^5.0.1",
     "gulp-concat": "^2.6.1",
     "gulp-rename": "^1.4.0",
     "gulp-strip-debug": "^3.0.0",
